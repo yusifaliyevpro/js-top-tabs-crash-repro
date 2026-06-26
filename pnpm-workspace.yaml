@@ -1,0 +1,13 @@
+allowBuilds:
+  msgpackr-extract: true
+  protobufjs: true
+  unrs-resolver: true
+nodeLinker: hoisted
+minimumReleaseAge: 1440
+trustPolicy: no-downgrade
+trustPolicyExclude:
+  - "@react-native-firebase/app-check"
+  - "@react-native-firebase/app"
+  - semver@6.3.1
+  - ua-parser-js@1.0.41||0.7.41
+  - eslint-import-resolver-typescript@3.10.1
